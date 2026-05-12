@@ -3,7 +3,8 @@ target/
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
-
+biblioteca-api/
+biblioteca-api-final/
 ### STS ###
 .apt_generated
 .classpath
